@@ -20,6 +20,6 @@ At HackUCD, our team built a student planner around a practical problem. When a 
 
 ## MusicMusic
 
-Abdullah Albadry and I built a Django music shop with genre filtering, basket management, checkout and stock checks. Abdullah finalised the original version.
+I co-developed a Django music shop with genre filtering, basket management, checkout and stock checks.
 
 [Portfolio edition](https://github.com/Kurbaday/MusicMusic) · [Original repository](https://github.com/albadra2/music-shop-django)
